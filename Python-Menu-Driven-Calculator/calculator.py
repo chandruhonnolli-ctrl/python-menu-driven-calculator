@@ -1,0 +1,46 @@
+# Menu Driven Calculator
+
+def add(a, b):
+    return a+b
+
+def sub(a, b):
+    return a-b
+
+def mul(a, b):
+    return a*b
+
+def div(a, b):
+    return a/b
+
+def menu():
+    print("\n---Simple Calculator---\n1. Addition\n2. Substract\n3. Multiply\n4. Division\n5. Exit")
+
+while True:
+    menu()
+
+    choice = int(input("Enter Your choice(1-5): "))
+
+    if choice in {1, 2, 3, 4}:
+        a = int(input("Enter first number: "))
+        b = int(input("Enter second number: "))
+
+    if choice == 1:
+        print("Result =", add(a, b))
+
+    elif choice == 2:
+        print("Result =", sub(a, b))
+
+    elif choice == 3:
+        print("Result =", mul(a, b))
+
+    elif choice == 4:
+        print("Result =", div(a, b))
+
+    elif choice == 5:
+        print("Exitting....!")
+        break
+
+    else:
+        print("Invalid choice. Try again! ")
+
+
